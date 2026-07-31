@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anshu Singh — Computer Science Undergraduate & Software Developer specializing in Node.js, Express.js, REST APIs, AI/ML and Cybersecurity. Open to internships and entry-level roles." />
+  <meta name="keywords" content="Anshu Singh, Software Developer, Node.js, Express.js, Backend Developer, GNIOT, Cybersecurity, Portfolio" />
+  <meta name="author" content="Anshu Singh" />
+  <meta property="og:title" content="Anshu Singh | Software Developer Portfolio" />
+  <meta property="og:description" content="Backend developer skilled in Node.js, Express.js, REST APIs, AI/ML and Cybersecurity. GNIOT CSE (Cyber Security) undergrad." />
+  <meta property="og:type" content="website" />
+  <title>Anshu Singh | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ========== CANVAS BACKGROUND ========== -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ========== LOADER ========== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">AS</div>
+      <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+      <p class="loader-text" id="loader-text">Initializing...</p>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <span class="logo-bracket">&lt;</span>AS<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Internship / Entry-Level Roles
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-greeting">Hi, I'm</span>
+        <span class="hero-name">Anshu Singh</span>
+      </h1>
+      <div class="hero-roles">
+        <span class="role-prefix">I build</span>
+        <div class="typewriter-wrap">
+          <span class="typewriter" id="typewriter"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+      </div>
+      <p class="hero-description">
+        CS Undergraduate specializing in <strong>Cyber Security</strong> at GNIOT. 
+        Passionate about building scalable backend systems, exploring AI/ML, and securing the digital world.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="btn-projects">
+          <span>View My Work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="btn-contact">
+          <span>Let's Talk</span>
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/anshu06singh" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub" id="social-github">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/anshu-singh-3525aa2a7" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" id="social-linkedin">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://leetcode.com/u/anshu06singh" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LeetCode" id="social-leetcode">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+        </a>
+        <a href="mailto:anshurajput8448967322@gmail.com" class="social-link" aria-label="Email" id="social-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-container" id="avatar-container">
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-img-wrap">
+          <img src="assets/profile.jpg" alt="Anshu Singh - Software Developer" class="avatar-img" id="avatar-img" />
+        </div>
+        <div class="avatar-badge ab-top-right">
+          <span>Node.js</span>
+        </div>
+        <div class="avatar-badge ab-bottom-left">
+          <span>AI / ML</span>
+        </div>
+        <div class="avatar-badge ab-top-left">
+          <span>Security</span>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card" id="stat-1">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Months Internship</span>
+        </div>
+        <div class="stat-card" id="stat-2">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-card" id="stat-3">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section about-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead">
+            I'm a Computer Science undergraduate specializing in <strong>Cyber Security</strong> at GNIOT, Greater Noida — passionate about writing clean, secure, and scalable code.
+          </p>
+          <p>
+            My journey spans backend development with <strong>Node.js & Express.js</strong>, machine learning exploration, and a deep curiosity for cybersecurity. I completed a 3-month internship at <strong>Advenx Entertainment</strong>, where I built and maintained REST APIs for their online entertainment platform.
+          </p>
+          <p>
+            I believe in building things that matter — whether it's a deepfake detection system using AI, or a security architecture that protects real users. I'm always eager to learn and grow across the full stack.
+          </p>
+          <div class="about-info-grid">
+            <div class="about-info-item">
+              <span class="info-label">📍 Location</span>
+              <span class="info-value">Greater Noida, UP, India</span>
+            </div>
+            <div class="about-info-item">
+              <span class="info-label">📞 Phone</span>
+              <span class="info-value">+91 8448967322</span>
+            </div>
+            <div class="about-info-item">
+              <span class="info-label">🎓 Degree</span>
+              <span class="info-value">B.Tech CSE (Cyber Security)</span>
+            </div>
+            <div class="about-info-item">
+              <span class="info-label">🏛️ College</span>
+              <span class="info-value">GNIOT, Affiliated to AKTU</span>
+            </div>
+            <div class="about-info-item">
+              <span class="info-label">📅 Grad Year</span>
+              <span class="info-value">2027 (Expected)</span>
+            </div>
+            <div class="about-info-item">
+              <span class="info-label">✅ Status</span>
+              <span class="info-value open-status">Open to Work</span>
+            </div>
+          </div>
+          <a href="mailto:anshurajput8448967322@gmail.com" class="btn btn-primary" id="btn-download-cv">
+            <span>Contact Me</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="about-cards reveal">
+          <div class="trait-card" id="trait-backend">
+            <div class="trait-icon">⚡</div>
+            <h3>Backend Development</h3>
+            <p>Building robust REST APIs and server-side logic with Node.js & Express.js.</p>
+          </div>
+          <div class="trait-card" id="trait-ai">
+            <div class="trait-icon">🤖</div>
+            <h3>AI / Machine Learning</h3>
+            <p>Hands-on with ML models — built a deepfake detection system using deep learning.</p>
+          </div>
+          <div class="trait-card" id="trait-security">
+            <div class="trait-icon">🛡️</div>
+            <h3>Cybersecurity</h3>
+            <p>Analyzing system vulnerabilities and proposing secure design architectures.</p>
+          </div>
+          <div class="trait-card" id="trait-dsa">
+            <div class="trait-icon">🧩</div>
+            <h3>DSA & Problem Solving</h3>
+            <p>Active LeetCode practitioner with strong foundations in data structures & algorithms.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills" class="section skills-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">My Tech Stack</h2>
+      </div>
+
+      <div class="skills-tabs" id="skills-tabs">
+        <button class="skill-tab active" data-tab="all" id="tab-all">All</button>
+        <button class="skill-tab" data-tab="languages" id="tab-languages">Languages</button>
+        <button class="skill-tab" data-tab="backend" id="tab-backend">Backend</button>
+        <button class="skill-tab" data-tab="frontend" id="tab-frontend">Frontend</button>
+        <button class="skill-tab" data-tab="databases" id="tab-databases">Databases</button>
+        <button class="skill-tab" data-tab="tools" id="tab-tools">Tools</button>
+        <button class="skill-tab" data-tab="cs" id="tab-cs">Core CS</button>
+      </div>
+
+      <div class="skills-grid" id="skills-grid">
+        <!-- Languages -->
+        <div class="skill-card reveal" data-category="languages" id="skill-js">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🟨</span></div>
+          <h4>JavaScript</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="85"></div></div>
+          <span class="skill-tag">Languages</span>
+        </div>
+        <div class="skill-card reveal" data-category="languages" id="skill-python">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🐍</span></div>
+          <h4>Python</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="75"></div></div>
+          <span class="skill-tag">Languages</span>
+        </div>
+        <div class="skill-card reveal" data-category="languages" id="skill-c">
+          <div class="skill-icon-wrap"><span class="skill-emoji">⚙️</span></div>
+          <h4>C</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="70"></div></div>
+          <span class="skill-tag">Languages</span>
+        </div>
+        <div class="skill-card reveal" data-category="languages" id="skill-java">
+          <div class="skill-icon-wrap"><span class="skill-emoji">☕</span></div>
+          <h4>Java</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="65"></div></div>
+          <span class="skill-tag">Languages</span>
+        </div>
+        <!-- Backend -->
+        <div class="skill-card reveal" data-category="backend" id="skill-nodejs">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🟩</span></div>
+          <h4>Node.js</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="88"></div></div>
+          <span class="skill-tag">Backend</span>
+        </div>
+        <div class="skill-card reveal" data-category="backend" id="skill-express">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🚀</span></div>
+          <h4>Express.js</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="85"></div></div>
+          <span class="skill-tag">Backend</span>
+        </div>
+        <div class="skill-card reveal" data-category="backend" id="skill-restapi">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🔗</span></div>
+          <h4>REST APIs</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="82"></div></div>
+          <span class="skill-tag">Backend</span>
+        </div>
+        <!-- Frontend -->
+        <div class="skill-card reveal" data-category="frontend" id="skill-html">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🌐</span></div>
+          <h4>HTML</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="80"></div></div>
+          <span class="skill-tag">Frontend</span>
+        </div>
+        <div class="skill-card reveal" data-category="frontend" id="skill-css">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🎨</span></div>
+          <h4>CSS</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="72"></div></div>
+          <span class="skill-tag">Frontend</span>
+        </div>
+        <!-- Databases -->
+        <div class="skill-card reveal" data-category="databases" id="skill-mongodb">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🍃</span></div>
+          <h4>MongoDB</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="78"></div></div>
+          <span class="skill-tag">Databases</span>
+        </div>
+        <div class="skill-card reveal" data-category="databases" id="skill-mysql">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🐬</span></div>
+          <h4>MySQL</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="60"></div></div>
+          <span class="skill-tag">Databases</span>
+        </div>
+        <!-- Tools -->
+        <div class="skill-card reveal" data-category="tools" id="skill-git">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🌿</span></div>
+          <h4>Git & GitHub</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="80"></div></div>
+          <span class="skill-tag">Tools</span>
+        </div>
+        <div class="skill-card reveal" data-category="tools" id="skill-postman">
+          <div class="skill-icon-wrap"><span class="skill-emoji">📬</span></div>
+          <h4>Postman</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="78"></div></div>
+          <span class="skill-tag">Tools</span>
+        </div>
+        <div class="skill-card reveal" data-category="tools" id="skill-vscode">
+          <div class="skill-icon-wrap"><span class="skill-emoji">💻</span></div>
+          <h4>VS Code</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="90"></div></div>
+          <span class="skill-tag">Tools</span>
+        </div>
+        <!-- Core CS -->
+        <div class="skill-card reveal" data-category="cs" id="skill-dsa">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🧩</span></div>
+          <h4>DSA</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="80"></div></div>
+          <span class="skill-tag">Core CS</span>
+        </div>
+        <div class="skill-card reveal" data-category="cs" id="skill-oops">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🔷</span></div>
+          <h4>OOPs</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="78"></div></div>
+          <span class="skill-tag">Core CS</span>
+        </div>
+        <div class="skill-card reveal" data-category="cs" id="skill-dbms">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🗄️</span></div>
+          <h4>DBMS</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="72"></div></div>
+          <span class="skill-tag">Core CS</span>
+        </div>
+        <div class="skill-card reveal" data-category="cs" id="skill-cybersec">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🛡️</span></div>
+          <h4>Cybersecurity</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="75"></div></div>
+          <span class="skill-tag">Core CS</span>
+        </div>
+        <div class="skill-card reveal" data-category="cs" id="skill-ml">
+          <div class="skill-icon-wrap"><span class="skill-emoji">🤖</span></div>
+          <h4>Machine Learning</h4>
+          <div class="skill-level"><div class="skill-bar" data-level="65"></div></div>
+          <span class="skill-tag">Core CS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE SECTION ========== -->
+  <section id="experience" class="section experience-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">03 / Experience</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal" id="exp-advenx">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Development Engineer Intern</h3>
+                <p class="timeline-company">
+                  <span class="company-dot"></span>
+                  Advenx Entertainment
+                </p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-period">Mar 2026 – Jun 2026</span>
+                <span class="timeline-type">Remote · 3 Months</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Built and maintained server-side logic and <strong>REST APIs</strong> using <strong>Node.js</strong> and <strong>Express.js</strong>, contributing to core backend features of the entertainment platform.</li>
+              <li>Collaborated with the team on feature delivery, adhered to company development practices, and maintained timely communication throughout the project lifecycle.</li>
+              <li>Received a <strong>Certificate of Internship Completion</strong> for professionalism, consistent delivery, and meaningful contribution to project goals.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="t-tag">Node.js</span>
+              <span class="t-tag">Express.js</span>
+              <span class="t-tag">REST APIs</span>
+              <span class="t-tag">Backend Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects" class="section projects-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">04 / Projects</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" id="project-deepfake">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">🤖</div>
+            <div class="project-links">
+              <a href="https://github.com/anshu06singh" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">AI-Powered Deepfake Detection System</h3>
+          <p class="project-desc">
+            Built an ML model for detecting manipulated media using deep learning techniques. Focused on identifying AI-generated or altered images and videos with high accuracy.
+          </p>
+          <div class="project-tags">
+            <span class="p-tag">Python</span>
+            <span class="p-tag">Machine Learning</span>
+            <span class="p-tag">Deep Learning</span>
+            <span class="p-tag">AI</span>
+            <span class="p-tag">Computer Vision</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-category">🤖 AI / ML</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="project-cybersec">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">🛡️</div>
+            <div class="project-links">
+              <a href="https://github.com/anshu06singh" target="_blank" rel="noopener noreferrer" class="project-link-icon" aria-label="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Cybersecurity Architecture Review</h3>
+          <p class="project-desc">
+            Analyzed system vulnerabilities and proposed secure design architectures. Published as a research contribution in November 2024.
+          </p>
+          <div class="project-tags">
+            <span class="p-tag">Networking</span>
+            <span class="p-tag">Cybersecurity</span>
+            <span class="p-tag">Security Analysis</span>
+            <span class="p-tag">Research</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-category">🛡️ Security</span>
+            <span class="project-date">📄 Published Nov 2024</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION SECTION ========== -->
+  <section id="education" class="section education-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">05 / Education</span>
+        <h2 class="section-title">Academic Background</h2>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card reveal" id="edu-gniot">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-content">
+            <span class="edu-year">2023 – 2027 (Expected)</span>
+            <h3>B.Tech — Computer Science & Engineering (Cyber Security)</h3>
+            <p class="edu-institution">Greater Noida Institute of Technology (GNIOT)</p>
+            <p class="edu-sub">Affiliated to AKTU, Lucknow · Greater Noida, UP</p>
+          </div>
+          <span class="edu-badge current">Current</span>
+        </div>
+        <div class="edu-card reveal" id="edu-xii">
+          <div class="edu-icon">🏫</div>
+          <div class="edu-content">
+            <span class="edu-year">2023</span>
+            <h3>Senior Secondary (XII) — CBSE</h3>
+            <p class="edu-institution">Govt. Co-Ed S V PH-III, Madanpur Khadar</p>
+            <p class="edu-sub">New Delhi · CBSE Board</p>
+          </div>
+        </div>
+        <div class="edu-card reveal" id="edu-x">
+          <div class="edu-icon">📚</div>
+          <div class="edu-content">
+            <span class="edu-year">2021</span>
+            <h3>High School (X) — CBSE</h3>
+            <p class="edu-institution">Trident Public School, H Maniyari</p>
+            <p class="edu-sub">Muzaffarpur, Bihar · CBSE Board</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs-section">
+        <h3 class="certs-title">Certifications & Achievements</h3>
+        <div class="certs-grid">
+          <div class="cert-card reveal" id="cert-pub">
+            <div class="cert-icon">📄</div>
+            <div class="cert-info">
+              <h4>Cybersecurity Architecture Review</h4>
+              <p>Published Research Contribution · November 2024</p>
+            </div>
+            <span class="cert-badge research">Research</span>
+          </div>
+          <div class="cert-card reveal" id="cert-genai">
+            <div class="cert-icon">🧠</div>
+            <div class="cert-info">
+              <h4>Generative AI and ChatGPT</h4>
+              <p>GeeksforGeeks</p>
+            </div>
+            <span class="cert-badge ai">AI</span>
+          </div>
+          <div class="cert-card reveal" id="cert-cybersec1">
+            <div class="cert-icon">🔐</div>
+            <div class="cert-info">
+              <h4>Introduction to Cybersecurity</h4>
+              <p>Simplilearn</p>
+            </div>
+            <span class="cert-badge security">Security</span>
+          </div>
+          <div class="cert-card reveal" id="cert-c">
+            <div class="cert-icon">⚙️</div>
+            <div class="cert-info">
+              <h4>C Programming</h4>
+              <p>IIT Kanpur</p>
+            </div>
+            <span class="cert-badge programming">Programming</span>
+          </div>
+          <div class="cert-card reveal" id="cert-cybercrime">
+            <div class="cert-icon">🔍</div>
+            <div class="cert-info">
+              <h4>Introduction to Cybercrime</h4>
+              <p>Simplilearn</p>
+            </div>
+            <span class="cert-badge security">Security</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">06 / Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-subtitle">I'm actively looking for internship and entry-level opportunities. Feel free to reach out!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card" id="contact-email">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:anshurajput8448967322@gmail.com" class="contact-value">anshurajput8448967322@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-icon">📞</div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+918448967322" class="contact-value">+91 8448967322</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-location">
+            <div class="contact-icon">📍</div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Greater Noida, UP, India</span>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-linkedin">
+            <div class="contact-icon">💼</div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/anshu-singh-3525aa2a7" target="_blank" rel="noopener noreferrer" class="contact-value">anshu-singh-3525aa2a7</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-github">
+            <div class="contact-icon">🐙</div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/anshu06singh" target="_blank" rel="noopener noreferrer" class="contact-value">anshu06singh</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-leetcode">
+            <div class="contact-icon">⚡</div>
+            <div>
+              <span class="contact-label">LeetCode</span>
+              <a href="https://leetcode.com/u/anshu06singh" target="_blank" rel="noopener noreferrer" class="contact-value">anshu06singh</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship Opportunity" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hi Anshu, I'd like to discuss..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <span id="btn-text">Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-success" id="form-success">
+            ✅ Message sent! Anshu will get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>AS<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-text">Designed & Built by <strong>Anshu Singh</strong> · 2024</p>
+      <p class="footer-sub">Computer Science Undergraduate · GNIOT, Greater Noida</p>
+      <div class="footer-socials">
+        <a href="https://github.com/anshu06singh" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/anshu-singh-3525aa2a7" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://leetcode.com/u/anshu06singh" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="LeetCode">LeetCode</a>
+        <a href="mailto:anshurajput8448967322@gmail.com" class="footer-social" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCROLL TO TOP ========== -->
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
